@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "password": "123456",
+      "nombres": "Joel",
+      "apellidos": "Peralta",
+      "dni": "87654321",
+      "telefono": "999888777",
+      "email": "admin@example.com"
+    }
+  ]
+}
