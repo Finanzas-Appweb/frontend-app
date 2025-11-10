@@ -1,16 +1,11 @@
 <script>
-//import { RouterLink, RouterView } from 'vue-router'
-import LoginComponent from '../src/app/modules/authentication/components/longin.component.vue'
-
 export default {
-  components: {
-    LoginComponent
-  }
+  name: "App"
 }
 </script>
 
 <template>
-  <LoginComponent />
+  <router-view />
 </template>
 
 <style scoped>

@@ -68,7 +68,7 @@ export default {
 
       <div class="footer">
         <p>¿No tienes una cuenta?</p>
-        <router-link to="/register">Crear cuenta<</router-link>
+        <router-link to="/register">Crear cuenta</router-link>
       </div>
     </div>
   </div>

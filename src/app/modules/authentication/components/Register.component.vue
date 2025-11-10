@@ -54,7 +54,7 @@ export default {
       <!-- Logo -->
       <div class="logo-section">
         <div class="logo-box">
-          <!-- Aquí coloca tu logo -->
+          <img src="../../../../app/assets/logo360.png" alt="Logo 360">
         </div>
         <h1>Urbania360</h1>
         <h2>Crear Cuenta</h2>
@@ -124,7 +124,7 @@ export default {
       <!-- Footer -->
       <div class="footer">
         <p>¿Ya tienes una cuenta?</p>
-        <a href="#" @click.prevent="goToLogin">Iniciar sesión</a>
+        <RouterLink to="/login">Iniciar sesión</RouterLink>
       </div>
     </div>
   </div>

@@ -3,7 +3,7 @@ import RegisterComponent from "@/app/modules/authentication/components/Register.
 import longinComponent from "@/app/modules/authentication/components/longin.component.vue";
 
 const routes = [
-  {path:"/", redirect: "/select-role"},
+  {path:"/", redirect: "/login"},
   {path: '/login', component: longinComponent },
   {path: '/register', component: RegisterComponent },
 
